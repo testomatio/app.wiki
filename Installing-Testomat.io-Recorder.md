@@ -1,0 +1,1 @@
+> ⚠️ At this moment recorder is in alpha stage. It is not available in Chrome Web Store yet
