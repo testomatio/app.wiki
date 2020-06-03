@@ -7,3 +7,4 @@
 - [testomat wiki pages](https://github.com/testomatio/app/wiki)
 - [testomat demo projects](https://github.com/testomatio/examples)
 - [raise issue / feature](https://github.com/testomatio/app/issues/new)
+- [test automation consulting for your project](https://sdclabs.com)
