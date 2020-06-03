@@ -1,4 +1,4 @@
-> Testomat.io is in the beta stage. We provide private beta access only by invitation
+> Testomat.io is in the beta stage. We provide private beta access only by invitation for now. Please see below how to request access.
 
 ## What you can do with testomat.io
 The main goal is to help you manage your automated tests with easy UI. 
