@@ -10,9 +10,9 @@ Table of content:
 
 Useful links:
 - email us: hello@testomat.io
-- twitter: twitter.com/testomatio
-- facebook: fb.com/testomatio 
-- telegram: t.me/testomatio
-- telegram group: t.me/testomatio_chat
-- slack: testomatio.herokuapp.com
+- twitter: [twitter.com/testomatio](https://twitter.com/testomatio)
+- facebook: [fb.com/testomatio](https://fb.com/testomatio) 
+- telegram: [t.me/testomatio](https://t.me/testomatio)
+- telegram group: [t.me/testomatio_chat](https://t.me/testomatio_chat)
+- slack: [testomatio.herokuapp.com](https://testomatio.herokuapp.com)
 - raise issue / request feature : https://github.com/testomatio/app/issues/new
