@@ -10,3 +10,5 @@ Please ask us questions in any comfortable way. Links are below:
 - wiki: [github.com/testomatio/app/wiki](https://github.com/testomatio/app/wiki)
 - demo projects: [github.com/testomatio/examples](https://github.com/testomatio/examples)
 - raise issue / request feature : https://github.com/testomatio/app/issues/new
+
+Need to make software testing or test automation for your project? Please request consulting [sdclabs.com](https://sdclabs.com)
