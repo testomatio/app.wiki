@@ -1,7 +1,7 @@
 > Testomat.io is in the beta stage. We provide private beta access only by invitation
 
 ## How to create an account
-- please sign up on testomat.io
+- please sign up on [testomat.io](https://testomat.io)
 - you will send email invitation to the system once you're verified
 - accomplish sing up by clicking on invitation link in email
 
