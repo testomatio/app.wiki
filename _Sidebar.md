@@ -1,0 +1,7 @@
+- hello@testomat.io
+- [twitter.com/testomatio](https://twitter.com/testomatio)
+- [fb.com/testomatio](https://fb.com/testomatio) 
+- [t.me/testomatio](https://t.me/testomatio)
+- [t.me/testomatio_chat](https://t.me/testomatio_chat)
+- [testomatio.herokuapp.com](https://testomatio.herokuapp.com)
+- [raise issue / feature](https://github.com/testomatio/app/issues/new)
