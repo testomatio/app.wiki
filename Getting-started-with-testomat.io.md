@@ -35,5 +35,3 @@ You are done.
 1. Follow import instruction on the welcome page to introspect your tests
 1. Execute command in terminal
 1. Your tests should be visible in testomat.io
-
-
