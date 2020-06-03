@@ -1,4 +1,4 @@
-Testomat.io is a simplified test management system for your automated tests.
+**Testomat.io is a simplified test management system for your automated tests.**
 
 Table of content:
 
