@@ -4,6 +4,7 @@
 - [t.me/testomatio](https://t.me/testomatio)
 - [t.me/testomatio_chat](https://t.me/testomatio_chat)
 - [testomatio.herokuapp.com](https://testomatio.herokuapp.com)
+- [linkedin.com/company/testomatio](https://www.linkedin.com/company/testomatio/)
 - [testomat wiki pages](https://github.com/testomatio/app/wiki)
 - [testomat demo projects](https://github.com/testomatio/examples)
 - [raise issue / feature](https://github.com/testomatio/app/issues/new)
