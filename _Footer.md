@@ -1,7 +1,7 @@
 Didn't find the information you are looking for? 
 
 Please ask us questions in any comfortable way. Links are below:
-- email us: hello@testomat.io
+- email us: testomatio@sdclabs.com
 - twitter: [twitter.com/testomatio](https://twitter.com/testomatio)
 - facebook: [fb.com/testomatio](https://fb.com/testomatio) 
 - telegram: [t.me/testomatio](https://t.me/testomatio)
