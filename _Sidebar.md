@@ -1,4 +1,4 @@
-- hello@testomat.io
+- testomatio@sdclabs.com
 - [twitter.com/testomatio](https://twitter.com/testomatio)
 - [fb.com/testomatio](https://fb.com/testomatio) 
 - [t.me/testomatio](https://t.me/testomatio)
