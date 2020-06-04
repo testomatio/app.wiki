@@ -7,3 +7,4 @@ Table of content:
 1. [Install recorder](https://github.com/testomatio/app/wiki/Testomat.io-Recorder)
 1. Import tests
 1. Execute tests
+1. [Reporter configuration](https://github.com/testomatio/reporter)
