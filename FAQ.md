@@ -28,10 +28,8 @@ Testomat.io is a management system for automated tests. We consider a few use ca
 - Resources. You have some free resources and you would like them to help the team to complete some tasks. Assign QAs to create test suites and test cases with detailed assets for test automation for SDET to speed up the process.
 - Simplicity and Transparency. You want to have one system to track test suites, test cases, steps, description, automated test implementation, results, and analytics. The system provides you all within one system with the ability to QA, SDET, and DEVs work together. 
 - Process. You want to align/bind your software testing and test automation processes to have synergy from it. Combine QA and SDET efforts to be responsible for whole results by using a systematic way of working. 
-- Development. You  
-- Reporting.
-- KPI. 
-- Teamwork. You have complex application business logic. You need to have a detailed description for the test automation team before they start.  
+- Reporting. No need to ask test automation team to provide your results. They run it and you check it on an ongoing basis in the reporting module
+- Teamwork. You have complex application business logic. You need to have a detailed description of the test automation team before they start.  
 
 
 ### Should I edit all automated tests to bind it to testomat.io descriptions?
