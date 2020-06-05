@@ -8,3 +8,4 @@ Table of content:
 1. Import tests
 1. Execute tests
 1. [Reporter configuration](https://github.com/testomatio/reporter)
+1. [FAQ](https://github.com/testomatio/FAQ)
