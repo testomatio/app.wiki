@@ -1,22 +1,38 @@
 Testomat.io frequently asked questions:
 
 ### Well, I don't understand what the purpose of testomat.io and how to use it?!
-Testomat.io is a management system for automated tests. We consider a few use cases of how it may help teams and companies.
-1. Tests planning:
-   - 
-1. Tests development: 
+Testomat.io is a management system for automated tests. We consider a few use cases of how it may help teams and companies. Let's divide it by roles:
+
+As QA engineer:
+- Planning. You can quickly create test suite and tests you need to test. Those tests will be available for test automation. Once automated tests created it can be bind with descriptions and everything will be available in one system: description, automated test implementation, test runs, attachments.
+- Cooperation. You have a checklist with tests that SDET needs to automate. Test suites and descriptions can be easily created with a few clicks based on checklist support. SDET will filter a non-automated test and will start an automation. Once tests are automated you will see the corresponding status against the tests. 
+- Development. You created a test but SDET doesn't understand what to automate. You can add steps, attachment, record, and replay sessions for SDET as assets so the test can be automated without questions. 
+- Maintenance. You see that automated tests are outdated and it's not catching defects in the application. You can check/review test steps and automated test implementation just in the system. The description may be updated than the automated test will be marked to be updated by SDET.
+- Maintenance. 
+
+As SDET:
+As Manager:
+
+
+
+
+1. Tests planning
+1. Tests development
    - Some write manual tests for further automation and you need to synchronize it.
-1. Tests execution:
-1. Tests reporting:
+   - SDET don't understand what to 
+1. Tests execution
+1. Tests reporting
 1. Teamwork on software testing:
-   - someone write test other develop it
-1. Maintenance: 
-   - You have a lot of automated tests and you need to supported it. 
-1. Management:
+   - someone write test others develop it
+   - QA doesn't understand what automated tests do. 
+1. Maintenance
+   - You have a lot of automated tests and you need to support it. 
+1. Test Management
    - Your manager wants to understand what is done with automated tests.
    - You need your manager to have one system to track manual tests and automated tests. 
+   - Your manager want to understand on ongoing basis what automated and non-automated.
 
-Also we are in active development to add:
+Also, we are in active development to add:
 - 1
 - 2
 - 3
