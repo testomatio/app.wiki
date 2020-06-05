@@ -1,7 +1,7 @@
 Testomat.io frequently asked questions:
 
 ### Well, I don't understand what the purpose of testomat.io is and how to use it?!
-Testomat.io is a management system for automated tests. We consider a few use cases of how it may help teams and companies. Let's divide it by roles:
+[Testomat.io](https://testomat.io) is a management system for automated tests. We consider a few use cases of how it may help teams and companies. Let's divide it by roles:
 
 **As QA engineer:**
 - Planning. You can quickly create a test suite and tests you need to check the application. Those test suites will be available for the test automation team. Once automated tests created, it can be bind with descriptions and everything will be available in one system: description, automated test implementation, test runs, attachments.
