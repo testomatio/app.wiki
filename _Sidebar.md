@@ -1,11 +1,11 @@
-- testomatio@sdclabs.com
+- contact@testomat.io
 - [twitter.com/testomatio](https://twitter.com/testomatio)
 - [fb.com/testomatio](https://fb.com/testomatio) 
 - [t.me/testomatio](https://t.me/testomatio)
 - [t.me/testomatio_chat](https://t.me/testomatio_chat)
-- [testomatio.herokuapp.com](https://testomatio.herokuapp.com)
+- [testomat.io slack](https://join.slack.com/t/testomatio/shared_invite/zt-1ac24wnao-EICi76nXmHbW3GQH4d22uA)
 - [linkedin.com/company/testomatio](https://www.linkedin.com/company/testomatio/)
 - [testomat wiki pages](https://github.com/testomatio/app/wiki)
 - [testomat demo projects](https://github.com/testomatio/examples)
 - [raise issue / feature](https://github.com/testomatio/app/issues/new)
-- [test automation consulting for your project](https://sdclabs.com)
+- [test automation consulting for your project](https://zapple.tech)
