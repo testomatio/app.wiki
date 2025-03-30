@@ -6,7 +6,7 @@ Please ask us questions in any comfortable way. Links are below:
 - facebook: [fb.com/testomatio](https://fb.com/testomatio) 
 - telegram: [t.me/testomatio](https://t.me/testomatio)
 - telegram group: [t.me/testomatio_chat](https://t.me/testomatio_chat)
-- slack: [testomatio.herokuapp.com](https://testomatio.herokuapp.com)
+- slack: [join.slack.com](https://join.slack.com/t/testomatio/shared_invite/zt-1ac24wnao-EICi76nXmHbW3GQH4d22uA)
 - linkedin: [linkedin.com/company/testomatio](https://www.linkedin.com/company/testomatio/)
 - wiki: [github.com/testomatio/app/wiki](https://github.com/testomatio/app/wiki)
 - demo projects: [github.com/testomatio/examples](https://github.com/testomatio/examples)
